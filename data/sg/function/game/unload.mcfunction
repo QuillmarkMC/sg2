@@ -6,6 +6,7 @@ scoreboard players reset * death
 scoreboard players reset * deathDelayTimer
 scoreboard players reset * playerPosition
 scoreboard players set $CountdownTimer.State timers 0
+scoreboard players set $InProgress chestRestock 0
 
 function sg:game/map_events/unload
 
