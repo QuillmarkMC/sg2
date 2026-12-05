@@ -21,5 +21,5 @@ scoreboard players set $CountdownTimer.State timers 0
 #bossbar
 function sg:game/border/state/grace with storage sg:options Options
 
-#schedule chest restock
-execute unless data storage sg:options {Options:{chest_restock_mode:"none"}} run function sg:game/chests/restock/schedule with storage sg:options Options
+#set chest restock
+execute unless data storage sg:options {Options:{chest_restock_mode:"none"}} run function sg:game/chests/restock/set_time

@@ -1,5 +1,6 @@
 execute at @s run playsound entity.experience_orb.pickup ambient @s ~ ~ ~ 1 1
 execute if score @s value matches ..0 run scoreboard players set @s value 1
+tellraw @s [{"text":"[!] ","color":"blue","bold": true},{"translate": "sg.lobby.options.actions.trigger.max_team_size","color": "white","bold": false,with:[{score:{name:"@s",objective:"value"}}]}]
 #compare new team size value against old value, change team mode if necessary
 execute if score @s value < $MaxTeamSize options run function sg:lobby/options/actions/max_team_size/reduce_team_size
 execute if score @s value > $MaxTeamSize options if score $MaxTeamSize options matches 1 run function sg:lobby/options/actions/max_team_size/clear_ready_team
