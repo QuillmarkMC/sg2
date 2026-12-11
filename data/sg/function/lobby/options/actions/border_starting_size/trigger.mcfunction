@@ -1,5 +1,4 @@
 execute at @s run playsound entity.experience_orb.pickup ambient @s ~ ~ ~ 1 1
-#TODO:
 execute if score @s value matches ..69 run scoreboard players set @s value 70
 execute if score @s value matches 1001.. run scoreboard players set @s value 1000
 tellraw @s [{"text":"[!] ","color":"blue","bold": true},{"translate": "sg.lobby.options.actions.trigger.border_starting_size","color": "white","bold": false,with:[{score:{name:"@s",objective:"value"}}]}]
