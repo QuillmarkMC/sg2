@@ -14,7 +14,8 @@
     "components": {
       "equippable": {
         "slot": "feet",
-        "asset_id": "leather"
+        "asset_id": "leather",
+        "equip_sound": "item.armor.equip_leather"
       },
       "damage": 0,
       "max_damage": 65,
